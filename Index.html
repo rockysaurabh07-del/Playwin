@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Playwin Number Game</title>
+
+<style>
+body {
+    background: #101828;
+    color: white;
+    text-align: center;
+    font-family: Arial;
+    padding: 30px;
+}
+
+h1 {
+    color: #ffcc00;
+}
+
+.box {
+    background: #24334a;
+    padding: 30px;
+    border-radius: 15px;
+    max-width: 350px;
+    margin: auto;
+}
+
+.number {
+    font-size: 80px;
+    color: #00ff99;
+    margin: 25px;
+}
+
+button {
+    background: #ffcc00;
+    color: black;
+    border: none;
+    padding: 15px 35px;
+    font-size: 20px;
+    border-radius: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>PLAYWIN</h1>
+
+<div class="box">
+<h2>Number 0 - 9</h2>
+
+<div class="number" id="number">0</div>
+
+<button onclick="showNumber()">START</button>
+
+</div>
+
+<script>
+function showNumber() {
+    let num = Math.floor(Math.random() * 10);
+    document.getElementById("number").innerText = num;
+}
+</script>
+
+</body>
+</html>
